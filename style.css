@@ -1,0 +1,58 @@
+:root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --accent: #38bdf8;
+    --white: #f1f5f9;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--white); line-height: 1.8; }
+
+header { padding: 1.5rem 8%; background: #0f172a; border-bottom: 2px solid var(--accent); position: sticky; top: 0; z-index: 1000; }
+nav { display: flex; justify-content: space-between; align-items: center; }
+nav ul { display: flex; list-style: none; gap: 30px; }
+nav ul li a { color: var(--white); text-decoration: none; font-weight: bold; }
+
+section { padding: 100px 10%; }
+.underline { width: 80px; height: 5px; background: var(--accent); margin-top: 15px; }
+
+#hero { text-align: center; padding: 150px 10%; background: linear-gradient(to bottom, #1e293b, #0f172a); }
+#hero h1 { font-size: 5rem; font-weight: 900; }
+
+.content-text p { margin-bottom: 20px; font-size: 1.2rem; color: #94a3b8; }
+
+.project-card { background: var(--card); padding: 50px; border-radius: 20px; border: 1px solid #334155; }
+.tech-stack { color: var(--accent); font-weight: 900; margin: 15px 0; }
+
+/* CONTACT TABLE STYLES */
+#contact { background-color: #0b1120; }
+.massive-text { font-size: 5rem; font-weight: 900; text-align: center; color: var(--white); }
+.underline-center { width: 150px; height: 8px; background: var(--accent); margin: 20px auto; }
+.personal-details { text-align: center; margin-bottom: 50px; font-size: 1.3rem; color: var(--accent); }
+
+.table-form-container { max-width: 1000px; margin: 0 auto; }
+.big-table { width: 100%; border-collapse: collapse; border: 4px solid #334155; background: var(--card); }
+.label-box { 
+    width: 30%; background: #0f172a; color: var(--accent); 
+    padding: 40px; font-weight: 900; font-size: 1.5rem; 
+    border: 1px solid #334155; text-align: left;
+}
+.input-box { border: 1px solid #334155; padding: 10px; }
+.input-box input, .input-box textarea { 
+    width: 100%; padding: 25px; background: transparent; 
+    border: none; color: white; font-size: 1.4rem; outline: none;
+}
+
+.center-btn { display: flex; justify-content: center; margin-top: 50px; }
+.mega-btn { 
+    background: var(--accent); color: #0f172a; padding: 30px 120px; 
+    font-size: 2rem; font-weight: 900; border-radius: 20px; 
+    border: none; cursor: pointer; transition: 0.3s;
+}
+.mega-btn:hover { background: white; transform: scale(1.05); }
+
+@media (max-width: 768px) {
+    .massive-text { font-size: 2.5rem; }
+    .label-box { font-size: 1rem; padding: 15px; }
+    .mega-btn { padding: 20px 40px; font-size: 1.2rem; }
+}
